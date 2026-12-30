@@ -1,0 +1,10 @@
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.8
+mglearn==0.2.0
+graphviz
+nltk>=3.9
+spacy>=3.8
+jupyter
